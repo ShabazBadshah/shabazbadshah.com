@@ -16,14 +16,14 @@ export const content = {
     name: 'Shabaz Badshah',
     /** One-liner used by structured data, the manifest and llms.txt */
     description:
-      'Product Manager. I take products from the problem to production, then keep them running.'
+      'Product Engineer. I take products from the problem to production, then keep them running.'
   },
 
   seo: {
-    title: 'Shabaz Badshah - Product Manager',
+    title: 'Shabaz Badshah - Product Engineer',
     /** Home page meta description */
     description:
-      'Shabaz Badshah is a product manager in the GTA. I own products end-to-end: problem framing, design, engineering, release and support after launch.',
+      'Shabaz Badshah is a product engineer in the GTA. I own products end-to-end: problem framing, design, engineering, release and support after launch.',
     keywords: [
       'product management',
       'product engineering',
@@ -63,10 +63,14 @@ export const content = {
 
   person: {
     name: 'Shabaz Badshah',
-    jobTitle: 'Product Manager',
+    jobTitle: 'Product Engineer',
     location: 'the Greater Toronto Area, Ontario, Canada',
     knowsAbout: [
       'Product management',
+      'Product engineering',
+      'AI development',
+      'AI/LLMs',
+      'Software engineering',
       'Healthcare digitization',
       'Software architecture',
       'REST APIs',
@@ -83,7 +87,7 @@ export const content = {
   llms: {
     /** Follows "<name> is a <jobTitle> based in <location>." in the llms.txt summary */
     focus:
-      'He is a hybrid product manager and full-stack engineer building zero-to-one applications. He offers end-to-end software development skillsets, from system architecture to final market launch, implementing features end-to-end, from problem definition to design, development, testing, deployment, and post-launch support.',
+      'He is a hybrid product engineer and full-stack engineer building zero-to-one applications. He offers end-to-end software development skillsets, from system architecture to final market launch, implementing features end-to-end, from problem definition to design, development, testing, deployment, and post-launch support.',
     usage:
       'Content below is free to summarize and cite with attribution and a link to the source page.'
   },
@@ -116,7 +120,7 @@ export const content = {
   /** Email subject per contact source, so each inquiry says where it came from */
   contact: {
     subject: {
-      career: 'Hey Shabaz 👋 (product manager role)',
+      career: 'Hey Shabaz 👋 (product manager/engineer role)',
       clinics: 'Hey Shabaz 👋 (free website review)'
     },
     /** Appended to the email body: "<signature> <source>" */
@@ -133,7 +137,7 @@ export const content = {
   hero: {
     sectionLabel: 'Introduction',
     name: 'Shabaz Badshah',
-    role: 'Technical Product Manager',
+    role: 'Product Engineer',
     title: 'I take products from the problem to production, then keep them running.',
     currentlyLabel: 'Currently',
     /** "<before> [Syftable]<after>" */
@@ -259,7 +263,7 @@ export const content = {
   footer: {
     /** The large call to action at the bottom of every page, per audience */
     cta: {
-      career: { prompt: 'Hiring a product manager?', label: "Let's talk." },
+      career: { prompt: 'Hiring a product engineer?', label: "Let's talk." },
       clinics: { prompt: 'Curious how your website is doing?', label: 'Get a free website review.' }
     },
     /** "<or> [email]" under a booking call to action, "<or> [book a call]" under an email one */
